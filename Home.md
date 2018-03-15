@@ -1,7 +1,7 @@
 Welcome to the OOOBackupRestore wiki!
 Out Of Office Backup and Restore for Exchange 2010
 
-This project was born after I was asked to replace all Exchange mailbox users OOO's (Out Of Office) messages with a unified Christmas message, preserving specific custom user settings and restoring those individual specific out of office settings afterwards. (In Australia it's very common for companies to close down just before Christmas and reopen at the beginning of the new year.)
+This project was born in December 2015 after I was asked to replace all Exchange mailbox users OOO's (Out Of Office) messages with a unified Christmas message, preserving specific custom user settings and restoring those individual specific out of office settings afterwards. (In Australia it's very common for companies to close down just before Christmas and reopen at the beginning of the new year.)
 
 This way the lucky ones who enjoyed a longer period of time off would have have their personal out of office message preserved, before and after the company break.
 
